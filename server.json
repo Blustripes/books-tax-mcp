@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "com.blu-stripes/books-tax",
+  "name": "io.github.Blustripes/books-tax",
   "title": "US Small Business Books & Tax Checker",
   "description": "Free US sales tax nexus checker (50 states + DC), 1099 checker, bookkeeping health score and business tax deadlines incl. Form 5472.",
   "version": "1.0.0",

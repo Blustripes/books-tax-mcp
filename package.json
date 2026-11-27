@@ -44,7 +44,7 @@
   "engines": {
     "node": ">=18"
   },
-  "mcpName": "com.blu-stripes/books-tax",
+  "mcpName": "io.github.Blustripes/books-tax",
   "repository": {
     "type": "git",
     "url": "https://github.com/Blustripes/books-tax-mcp"
