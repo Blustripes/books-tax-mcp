@@ -1,0 +1,52 @@
+{
+  "name": "@blustripes/books-tax-mcp",
+  "version": "1.0.0",
+  "description": "Free MCP server: US sales tax nexus checker, 1099 checker, bookkeeping health score and business tax deadlines — by Blustripes",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/http.js",
+    "start:stdio": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sales-tax",
+    "economic-nexus",
+    "1099",
+    "bookkeeping",
+    "quickbooks",
+    "small-business",
+    "tax-deadlines",
+    "form-5472"
+  ],
+  "author": "Blustripes Consulting LLC (https://www.blu-stripes.com)",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "bin": {
+    "blustripes-books-tax-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "homepage": "https://www.blu-stripes.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "com.blu-stripes/books-tax",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Blustripes/books-tax-mcp"
+  }
+}

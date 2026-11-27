@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.blu-stripes/books-tax",
+  "title": "US Small Business Books & Tax Checker",
+  "description": "Free US sales tax nexus checker (50 states + DC), 1099 checker, bookkeeping health score and business tax deadlines incl. Form 5472.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.blu-stripes.com",
+  "packages": [
+    { "registryType": "npm", "identifier": "@blustripes/books-tax-mcp", "version": "1.0.0", "transport": { "type": "stdio" } }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.blu-stripes.com/mcp" }
+  ]
+}
